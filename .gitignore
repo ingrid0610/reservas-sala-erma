@@ -1,0 +1,18 @@
+# NetBeans / Ant
+/build/
+/dist/
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Java
+*.class
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+
+# Local configuration and database backups
+*.log
+*.sql.zip
